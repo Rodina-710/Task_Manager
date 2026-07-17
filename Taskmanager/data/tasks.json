@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "title": "Write My Math Problem",
+        "description": "Write 3 solutions for my problem",
+        "category": "Study",
+        "priority": "Medium",
+        "status": "Pending",
+        "created_at": "2026-07-17 20:28",
+        "due_date": "2026-07-23"
+    },
+    {
+        "id": 2,
+        "title": "AI Project Search",
+        "description": "Search for AI finial project to my Last year academic",
+        "category": "Search",
+        "priority": "Medium",
+        "status": "Completed",
+        "created_at": "2026-07-17 20:30",
+        "due_date": "2026-08-23"
+    }
+]
